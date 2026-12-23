@@ -5,29 +5,9 @@
     "reason": "not_found"
   },
   {
-    "eaId": "Excited_Pianist",
-    "displayName": "Excited Pianist",
-    "reason": "fetch_failed"
-  },
-  {
     "eaId": "Heelix",
     "displayName": "Heelix",
     "reason": "not_found"
-  },
-  {
-    "eaId": "TheTwitchGirl",
-    "displayName": "TwitchGirl",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "Bourn3A",
-    "displayName": "Bourne",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "JonPM1",
-    "displayName": "Jon",
-    "reason": "fetch_failed"
   },
   {
     "eaId": "kathemkh9",
@@ -35,18 +15,8 @@
     "reason": "no_data"
   },
   {
-    "eaId": "pkidarkpki",
-    "displayName": "Dark",
-    "reason": "fetch_failed"
-  },
-  {
     "eaId": "IHerkyI",
     "displayName": "herky",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "CHASEXRYAN",
-    "displayName": "Noxious",
     "reason": "fetch_failed"
   },
   {
@@ -55,8 +25,18 @@
     "reason": "fetch_failed"
   },
   {
-    "eaId": "elevate1871",
-    "displayName": "elevate1871",
+    "eaId": "BEARTACULAR",
+    "displayName": "BEARTACULAR",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "ADabWillDo27",
+    "displayName": "ADabWillDo27",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "itsichor",
+    "displayName": "itsichor",
     "reason": "fetch_failed"
   },
   {
@@ -75,13 +55,43 @@
     "reason": "fetch_failed"
   },
   {
-    "eaId": "YOURNIGHTMARE987",
-    "displayName": "YOURNIGHTMARE987",
+    "eaId": "huggies_ttv",
+    "displayName": "huggies_ttv",
     "reason": "fetch_failed"
   },
   {
-    "eaId": "ramona1501",
-    "displayName": "ramona1501",
+    "eaId": "dorde002",
+    "displayName": "dorde002",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Spritchard14",
+    "displayName": "Spritchard14",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "xsqueezex",
+    "displayName": "xsqueezex",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Ghost690212",
+    "displayName": "Ghost690212",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Shadowduck",
+    "displayName": "Shadowduck",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Shadowduck06",
+    "displayName": "Shadowduck06",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "YOURNIGHTMARE987",
+    "displayName": "YOURNIGHTMARE987",
     "reason": "fetch_failed"
   },
   {
@@ -90,13 +100,23 @@
     "reason": "fetch_failed"
   },
   {
-    "eaId": "Topis91",
-    "displayName": "Topis91",
+    "eaId": "PIPXMUYGRANDE",
+    "displayName": "PIPXMUYGRANDE",
     "reason": "fetch_failed"
   },
   {
-    "eaId": "Hellscyth",
-    "displayName": "Hellscyth",
+    "eaId": "Alfredo1396",
+    "displayName": "Alfredo1396",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "jems615",
+    "displayName": "jems615",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Maluma020617",
+    "displayName": "Maluma020617",
     "reason": "fetch_failed"
   }
 ]
