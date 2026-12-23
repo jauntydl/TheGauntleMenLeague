@@ -1,8 +1,18 @@
 [
   {
+    "eaId": "esangol",
+    "displayName": "iTz Wartech",
+    "reason": "fetch_failed"
+  },
+  {
     "eaId": "Vanzz_GG",
     "displayName": "vye",
     "reason": "not_found"
+  },
+  {
+    "eaId": "Excited_Pianist",
+    "displayName": "Excited Pianist",
+    "reason": "fetch_failed"
   },
   {
     "eaId": "Heelix",
@@ -10,9 +20,29 @@
     "reason": "not_found"
   },
   {
+    "eaId": "TheTwitchGirl",
+    "displayName": "TwitchGirl",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "kricked",
+    "displayName": "kricked",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Nickybzbz",
+    "displayName": "Nickybzbz",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "JonPM1",
+    "displayName": "Jon",
+    "reason": "fetch_failed"
+  },
+  {
     "eaId": "kathemkh9",
     "displayName": "Kathem",
-    "reason": "no_data"
+    "reason": "fetch_failed"
   },
   {
     "eaId": "pkidarkpki",
@@ -27,41 +57,6 @@
   {
     "eaId": "CHASEXRYAN",
     "displayName": "Noxious",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "ZIKU333",
-    "displayName": "ZIKU333",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "Exclusiive_9",
-    "displayName": "Exclusiive_9",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "DIA6711",
-    "displayName": "DIA6711",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "Grizzzvg",
-    "displayName": "Grizzzvg",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "GrizEeee",
-    "displayName": "GrizEeee",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "dirtymcrae",
-    "displayName": "dirtymcrae",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "HoRR1DDD",
-    "displayName": "HoRR1DDD",
     "reason": "fetch_failed"
   },
   {
@@ -80,18 +75,18 @@
     "reason": "fetch_failed"
   },
   {
+    "eaId": "JayCobia",
+    "displayName": "JayCobia",
+    "reason": "fetch_failed"
+  },
+  {
+    "eaId": "Exoticzzzonly",
+    "displayName": "Exoticzzzonly",
+    "reason": "fetch_failed"
+  },
+  {
     "eaId": "Splyph420",
     "displayName": "Splyph420",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "vinnydot-",
-    "displayName": "vinnydot-",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "Antimere99",
-    "displayName": "Antimere99",
     "reason": "fetch_failed"
   },
   {
@@ -100,48 +95,8 @@
     "reason": "fetch_failed"
   },
   {
-    "eaId": "elevate1871",
-    "displayName": "elevate1871",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "BEARTACULAR",
-    "displayName": "BEARTACULAR",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "xpwnja",
-    "displayName": "xpwnja",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "ADabWillDo1998",
-    "displayName": "ADabWillDo1998",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "ADabWillDo27",
-    "displayName": "ADabWillDo27",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "itsichor",
-    "displayName": "itsichor",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "Viandinea",
-    "displayName": "Viandinea",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "sonofthebearded",
-    "displayName": "sonofthebearded",
-    "reason": "fetch_failed"
-  },
-  {
-    "eaId": "AusEisen",
-    "displayName": "AusEisen",
+    "eaId": "phem0r",
+    "displayName": "phem0r",
     "reason": "fetch_failed"
   }
 ]
